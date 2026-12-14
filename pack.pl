@@ -6,5 +6,4 @@ author('DIVELUX', 'hello@diveluxsaunahat.com').
 maintainer('DIVELUX', 'hello@diveluxsaunahat.com').
 packager('DIVELUX', 'hello@diveluxsaunahat.com').
 home('https://diveluxsaunahat.com/pages/sauna-tools').
-download('https://github.com/divelux/sauna-planner-prolog/archive/v*.zip').
 requires(prolog >= '9.0.0').
